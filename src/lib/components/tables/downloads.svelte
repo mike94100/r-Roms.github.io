@@ -2,8 +2,8 @@
     import {
         Table, TableBody, TableCell,
         TableHead, TableHeader, TableRow,
-    } from "$lib/components/ui/table/index.js";
-    import type { DownloadRow } from "$lib/types.js";
+    } from "#lib/components/ui/table/index.js";
+    import type { DownloadRow } from "#lib/types.js";
 
     let {
         headers = ["Title", "Downloads", "Torrents"],
@@ -14,7 +14,7 @@
     } = $props();
 </script>
 
-<h2 class="header2">ROM Collections</h2>
+<h2 class="header2">Downloads</h2>
 <div class="table-container">
 <Table>
     <TableHeader>

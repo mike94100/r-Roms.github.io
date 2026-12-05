@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, Vimm, LolROMs } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, Vimm, LolROMs } from "#lib/data/sites.js";
 
 const header: string = "Nintendo Virtual Boy"
 const EmulatorPath: string = "Virtual_Boy_emulators#Emulators"

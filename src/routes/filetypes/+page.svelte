@@ -1,7 +1,7 @@
 <script lang="ts">
     import type { PageData } from "./$types.js";
-    import Rvz from "$lib/components/rvz.svelte";
-    import ListBullet from "$lib/components/lists/bullet.svelte"
+    import Rvz from "#lib/components/rvz.svelte";
+    import ListBullet from "#lib/components/lists/bullet.svelte"
 
     let { data }: { data: PageData } = $props();
 </script>

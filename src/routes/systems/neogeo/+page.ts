@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive } from "#lib/data/sites.js";
 
 const header: string = "SNK Neo Geo & Neo Geo CD"
 const EmulatorPath: string = "Neo_Geo_and_variants#Emulators"

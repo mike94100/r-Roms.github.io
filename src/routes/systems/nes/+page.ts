@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, Vimm, LolROMs, ROMsTime } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, Vimm, LolROMs, ROMsTime } from "#lib/data/sites.js";
 
 const header: string = "Nintendo Entertainment System / Famicom"
 const EmulatorPath: string = "Nintendo_Entertainment_System_emulators#Comparisons"

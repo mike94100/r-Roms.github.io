@@ -1,5 +1,5 @@
 import type { PageLoad } from "./$types.js";
-import type { Link } from "$lib/types.js";
+import type { Link } from "#lib/types.js";
 
 const sites: Link[] = [
     {

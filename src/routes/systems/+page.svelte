@@ -1,6 +1,6 @@
 <script lang="ts">
     import type { PageData } from "./$types.js";
-    import GridSystem from "$lib/components/grid/system.svelte"
+    import GridSystem from "#lib/components/grid/system.svelte"
     let { data }: { data: PageData } = $props();
 </script>
 

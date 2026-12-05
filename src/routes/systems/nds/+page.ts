@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, Vimm, LolROMs, ROMsTime } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, Vimm, LolROMs, ROMsTime } from "#lib/data/sites.js";
 
 const header: string = "Nintendo DS"
 const EmulatorPath: string = "Nintendo_DS_emulators#Emulators"

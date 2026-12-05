@@ -1,5 +1,5 @@
 <script lang="ts">
-    import type { Link } from "$lib/types.js";
+    import type { Link } from "#lib/types.js";
 
     let { links }: { links: Link[] } = $props();
 </script>

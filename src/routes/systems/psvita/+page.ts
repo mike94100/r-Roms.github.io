@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, NoPayStation } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, NoPayStation } from "#lib/data/sites.js";
 
 const header: string = "Sony PlayStation Vita"
 const EmulatorPath: string = "PlayStation_Vita_emulators#Emulators"

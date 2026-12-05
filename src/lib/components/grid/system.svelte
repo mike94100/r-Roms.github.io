@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { LinkSystem } from "$lib/types.js";
+  import type { LinkSystem } from "#lib/types.js";
 
   let { systems = [] }: { systems: LinkSystem[] } = $props();
 

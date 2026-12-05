@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, type Link, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, hShop, LolROMs, Vimm, ROMsTime } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, type Link, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, hShop, LolROMs, Vimm, ROMsTime } from "#lib/data/sites.js";
 
 const header: string = "Nintendo 3DS"
 const EmulatorPath: string = "Nintendo_3DS_emulators#Emulators"

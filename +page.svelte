@@ -6,7 +6,7 @@
         TableHead,
         TableHeader,
         TableRow,
-    } from "$lib/components/ui/table/index.js";
+    } from "#lib/components/ui/table/index.js";
 </script>
 
 <div class="mx-8 mb-8 mt-8 space-y-4 bg-background">

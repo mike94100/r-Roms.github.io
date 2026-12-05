@@ -1,4 +1,4 @@
-import { type Link } from "$lib/types.js";
+import { type Link } from "#lib/types.js";
 
 export const Vimm: Link = {
     name: "Vimm's Lair", url: "https://vimm.net",

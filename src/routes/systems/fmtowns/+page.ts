@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, LolROMs } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, LolROMs } from "#lib/data/sites.js";
 
 const header: string = "Fujitsu FM-Towns"
 const EmulatorPath: string = "FM_Towns_emulators#Emulators"

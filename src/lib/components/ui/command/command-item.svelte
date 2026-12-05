@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Command as CommandPrimitive } from "bits-ui";
-	import { cn } from "$lib/utils.js";
+	import { cn } from "#lib/utils.js";
 	import { HugeiconsIcon } from "@hugeicons/svelte"
 	import { Tick02Icon } from '@hugeicons/core-free-icons';
 

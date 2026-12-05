@@ -1,9 +1,8 @@
 <script lang="ts">
     import type { PageData } from "./$types.js";
-    import { resolve } from "$app/paths";
-    import ListBullet from "$lib/components/lists/bullet.svelte";
-    import { PRESERVE } from "$lib/data/siteparts.js"
-    import * as Accordion from "$lib/components/ui/accordion/index.js";
+    import ListBullet from "#lib/components/lists/bullet.svelte";
+    import { PRESERVE } from "#lib/data/siteparts.js"
+    import * as Accordion from "#lib/components/ui/accordion/index.js";
     let { data }: { data: PageData } = $props();
 </script>
 

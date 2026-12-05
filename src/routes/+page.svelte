@@ -1,6 +1,6 @@
 <script lang="ts">
     import type { PageData } from "./$types.js";
-    import ListBullet from "$lib/components/lists/bullet.svelte";
+    import ListBullet from "#lib/components/lists/bullet.svelte";
     import { HugeiconsIcon } from "@hugeicons/svelte";
     import { SidebarLeftIcon } from '@hugeicons/core-free-icons';
     let { data }: { data: PageData } = $props();

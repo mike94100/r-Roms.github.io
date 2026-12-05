@@ -3,10 +3,10 @@
     import { page } from "$app/state";
     import "../app.css";
     import { ModeWatcher } from "mode-watcher";
-    import * as NavigationMenu from "$lib/components/ui/navigation-menu/index.js";
-    import { cn } from "$lib/utils.js";
+    import * as NavigationMenu from "#lib/components/ui/navigation-menu/index.js";
+    import { cn } from "#lib/utils.js";
     import type { HTMLAttributes } from "svelte/elements";
-    import NavigationMenuItem from "$lib/components/ui/navigation-menu/navigation-menu-item.svelte";
+    import NavigationMenuItem from "#lib/components/ui/navigation-menu/navigation-menu-item.svelte";
     const components: { title: string; href: string; description: string }[] = [
         {
             title: "Alert Dialog",
@@ -50,13 +50,13 @@
         href: string;
         content: string;
     };
-    import { Button } from "$lib/components/ui/button/index.js";
-    import { Separator } from "$lib/components/ui/separator/index.js";
+    import { Button } from "#lib/components/ui/button/index.js";
+    import { Separator } from "#lib/components/ui/separator/index.js";
     import SunIcon from "@lucide/svelte/icons/sun";
     import MoonIcon from "@lucide/svelte/icons/moon";
     import { toggleMode } from "mode-watcher";
-    import * as Sidebar from "$lib/components/ui/sidebar/index.js";
-    import AppSidebar from "$lib/components/app-sidebar.svelte";
+    import * as Sidebar from "#lib/components/ui/sidebar/index.js";
+    import AppSidebar from "#lib/components/app-sidebar.svelte";
     import { resolve } from "$app/paths";
     let { children, data }: { children: any, data: PageData} = $props();
 </script>

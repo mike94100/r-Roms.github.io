@@ -1,6 +1,6 @@
 <script lang="ts">
-    import * as Sidebar from "$lib/components/ui/sidebar/index.js";
-    import { sidebarItems } from "$lib/data/sidebar.js";
+    import * as Sidebar from "#lib/components/ui/sidebar/index.js";
+    import { sidebarItems } from "#lib/data/sidebar.js";
 </script>
 
 <Sidebar.Root collapsible="offcanvas">

@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, Vimm, LolROMs } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive, Vimm, LolROMs } from "#lib/data/sites.js";
 
 const header: string = "NEC PC Engine CD / TurboGrafx CD"
 const EmulatorPath: string = "TurboGrafx_CD_emulators#Emulators"

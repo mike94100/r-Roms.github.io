@@ -1,7 +1,7 @@
 <script lang="ts">
-    import img1 from "$lib/img/rvz1.png";
-    import img2 from "$lib/img/rvz2.png";
-    import ImageZoomed from "$lib/components/ImageZoomed.svelte";
+    import img1 from "#lib/img/rvz1.png";
+    import img2 from "#lib/img/rvz2.png";
+    import ImageZoomed from "#lib/components/ImageZoomed.svelte";
 </script>
 
 <h2 class="header2">

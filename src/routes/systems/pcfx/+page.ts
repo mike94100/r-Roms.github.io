@@ -1,6 +1,6 @@
 import type { PageLoad } from "./$types.js";
-import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive } from "$lib/data/sites.js";
+import { type DownloadRow, type FileType, extendSite } from "#lib/types.js";
+import { Minerva, InternetArchive } from "#lib/data/sites.js";
 
 const header: string = "NEC PC-FX & PC-FXGA"
 const EmulatorPath: string = "PC-FX_emulators#Emulators"

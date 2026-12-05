@@ -2,8 +2,8 @@
     import {
         Table, TableBody, TableCell,
         TableHead, TableHeader, TableRow,
-    } from "$lib/components/ui/table/index.js";
-    import type { FileType } from "$lib/types.js";
+    } from "#lib/components/ui/table/index.js";
+    import type { FileType } from "#lib/types.js";
     import Check from "@lucide/svelte/icons/check";
     import X from "@lucide/svelte/icons/x";
 

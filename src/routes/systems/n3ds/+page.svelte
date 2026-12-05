@@ -1,12 +1,12 @@
 <script lang="ts">
     import type { PageData } from "./$types.js";
-    import TableDownloads from "$lib/components/tables/downloads.svelte";
-    import TableFileType from "$lib/components/tables/filetypes.svelte";
-    import ListBullet from "$lib/components/lists/bullet.svelte";
-    import SnippetEmulator from "$lib/components/emulator.svelte";
-    import { SETS } from "$lib/data/siteparts.js"
-    import prohibitionSign from "$lib/img/3dsmiierror.png";
-    import ImageZoomed from "$lib/components/ImageZoomed.svelte";
+    import TableDownloads from "#lib/components/tables/downloads.svelte";
+    import TableFileType from "#lib/components/tables/filetypes.svelte";
+    import ListBullet from "#lib/components/lists/bullet.svelte";
+    import SnippetEmulator from "#lib/components/emulator.svelte";
+    import { SETS } from "#lib/data/siteparts.js"
+    import prohibitionSign from "#lib/img/3dsmiierror.png";
+    import ImageZoomed from "#lib/components/ImageZoomed.svelte";
 
     let { data }: { data: PageData } = $props();
 </script>
