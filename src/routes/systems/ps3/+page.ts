@@ -112,6 +112,7 @@ const downloads: DownloadRow[] = [
             extendSite(InternetArchive, "download/sony_playstation3_x", "Archive (X)"),
             extendSite(InternetArchive, "download/sony_playstation3_y", "Archive (Y)"),
             extendSite(InternetArchive, "download/sony_playstation3_z", "Archive (Z)"),
+            extendSite(InternetArchive, "details/@superbio?query=ps3", "Archive (SuperBio PS3 Collection)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/Redump/Sony%20-%20PlayStation%203/")

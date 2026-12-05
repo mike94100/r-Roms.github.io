@@ -11,6 +11,7 @@ const downloads: DownloadRow[] = [
         downloads: [
             extendSite(Vimm, "vault/GameCube"),
             extendSite(LolROMs, "Nintendo/GameCube"),
+            extendSite(InternetArchive, "details/@superbio?query=gamecube", "Archive (SuperBio Gamecube Collection)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/Redump/Nintendo%20-%20GameCube%20-%20NKit%20RVZ%20[zstd-19-128k]/")]

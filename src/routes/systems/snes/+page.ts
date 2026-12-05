@@ -11,6 +11,7 @@ const downloads: DownloadRow[] = [
         downloads: [
             extendSite(Vimm, "vault/SNES"),
             extendSite(LolROMs, "Nintendo/Super%20Nintendo%20Entertainment%20System"),
+            extendSite(InternetArchive, "details/No-Intro_SNES_Collection", "Archive (SuperBio SNES)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/")

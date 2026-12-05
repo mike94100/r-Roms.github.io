@@ -12,6 +12,7 @@ const downloads: DownloadRow[] = [
             extendSite(Vimm, "vault/GBA"),
             extendSite(LolROMs, "Nintendo/Game%20Boy%20Advance"),
             extendSite(ROMsTime, "roms?platform=game-boy-advance"),
+            extendSite(InternetArchive, "details/No-Intro_GameBoy_Advance_Collection", "Archive (SuperBio GBA)"),
             
         ],
         torrents: [
@@ -43,6 +44,14 @@ const downloads: DownloadRow[] = [
         ],
         torrents: [
             extendSite(Minerva, "browse/No-Intro/Nintendo%20-%20Game%20Boy%20Advance%20(e-Reader)/")
+        ]
+    },
+    {
+        title: "BIOS (Optional)",
+        downloads: [
+            extendSite(LolROMs, "Nintendo/Game%20Boy%20Advance/%5BBIOS%5D%20Nintendo%20Game%20Boy%20Advance%20Boot%20ROM%20%28World%29.7z"),
+        ],
+        torrents: [
         ]
     },
 ];

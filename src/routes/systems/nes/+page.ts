@@ -12,6 +12,7 @@ const downloads: DownloadRow[] = [
             extendSite(Vimm, "vault/NES"),
             extendSite(LolROMs, "Nintendo/Nintendo%20Entertainment%20System/Headered%20%28NES2.0%29"),
             extendSite(ROMsTime, "roms?platform=nes"),
+            extendSite(InternetArchive, "details/NES_Test_Collection_3", "Archive (SuperBio NES)"),
 
         ],
         torrents: [

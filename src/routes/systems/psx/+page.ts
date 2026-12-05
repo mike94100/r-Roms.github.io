@@ -35,9 +35,18 @@ const downloads: DownloadRow[] = [
             extendSite(InternetArchive, "download/sony_playstation_part3", "Archive (Part 3) (J-N)"),
             extendSite(InternetArchive, "download/sony_playstation_part4", "Archive (Part 4) (O-S)"),
             extendSite(InternetArchive, "download/sony_playstation_part5", "Archive (Part 5) (T-Z)"),
+            extendSite(InternetArchive, "https://archive.org/details/@superbio?query=ps1", "Archive (SuperBio PS1 Collection)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/Redump/Sony%20-%20PlayStation/"),
+        ]
+    },
+    {
+        title: "BIN/CUE Format",
+        downloads: [
+            extendSite(LolROMs, "Sony%20-%20PlayStation/BIOS%20Images%20%2824%29%20%282026-06-16%29"),
+        ],
+        torrents: [
         ]
     },
 ];

@@ -1,9 +1,20 @@
 import type { PageLoad } from "./$types.js";
 import { type DownloadRow, type FileType, extendSite } from "$lib/types.js";
-import { Minerva, InternetArchive, Vimm, LolROMs } from "$lib/data/sites.js";
+import { Minerva, InternetArchive, NoPayStation } from "$lib/data/sites.js";
 
 const header: string = "Sony Playstation 4"
 const EmulatorPath: string = "PlayStation_4_emulators#Emulators_and_compatibility_layers"
+
+const downloads: DownloadRow[] = [
+    {
+        title: "PKG Format",
+        downloads: [
+            NoPayStation,
+        ],
+        torrents: [
+        ]
+    }
+];
 
 const fileTypes: FileType[] = [
     {   extension: ".pkg", recommended: true,
@@ -12,5 +23,5 @@ const fileTypes: FileType[] = [
 ];
 
 export const load: PageLoad = () => {    
-    return { header, EmulatorPath, fileTypes};
+    return { header, EmulatorPath, downloads , fileTypes};
 };

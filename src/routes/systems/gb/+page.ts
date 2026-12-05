@@ -12,6 +12,7 @@ const downloads: DownloadRow[] = [
             extendSite(Vimm, "vault/GB"),
             extendSite(LolROMs, "Nintendo/Game%20Boy"),
             extendSite(ROMsTime, "roms?platform=game-boy"),
+            extendSite(InternetArchive, "details/No-Intro_GameBoy_Collection", "Archive (SuperBio GB)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/No-Intro/Nintendo%20-%20Game%20Boy")
@@ -23,6 +24,7 @@ const downloads: DownloadRow[] = [
             extendSite(Vimm, "vault/GBC"),
             extendSite(LolROMs, "Nintendo/Game%20Boy%20Color"),
             extendSite(ROMsTime, "roms?platform=game-boy-color"),
+            extendSite(InternetArchive, "details/No-Intro_GameBoy_Color_Collection", "Archive (SuperBio GBC)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/No-Intro/Nintendo%20-%20Game%20Boy%20Color/"),

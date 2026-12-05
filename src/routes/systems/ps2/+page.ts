@@ -76,9 +76,18 @@ const downloads: DownloadRow[] = [
             extendSite(InternetArchive, "download/sony_playstation2_x", "Archive (X)"),
             extendSite(InternetArchive, "download/sony_playstation2_y", "Archive (Y) (Taken Down)"),
             extendSite(InternetArchive, "download/sony_playstation2_z", "Archive (Z)"),
+            extendSite(InternetArchive, "https://archive.org/details/@superbio?query=ps2", "Archive (SuperBio PS2 Collection)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/Redump/Sony%20-%20PlayStation%202/"),
+        ]
+    },
+    {
+        title: "BIOS (Required)",
+        downloads: [
+            extendSite(LolROMs, "Sony%20-%20PlayStation%202/BIOS%20%28175%29%20%282026-10-10%29"),
+        ],
+        torrents: [
         ]
     },
 ];

@@ -12,6 +12,7 @@ const downloads: DownloadRow[] = [
             extendSite(Vimm, "vault/DS"),
             extendSite(LolROMs, "Nintendo/DS"),
             extendSite(ROMsTime, "roms?platform=nintendo-ds"),
+            extendSite(InternetArchive, "details/@superbio?query=DS", "Archive (SuperBio DS Collection)"),
         ],
         torrents: [
             extendSite(Minerva, "browse/No-Intro/Nintendo%20-%20Nintendo%20DS%20(Decrypted)/")

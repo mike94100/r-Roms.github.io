@@ -12,6 +12,8 @@ const downloads: DownloadRow[] = [
             extendSite(Vimm, "vault/N64"),
             extendSite(LolROMs, "Nintendo/Nintendo%2064"),
             extendSite(ROMsTime, "roms?platform=nintendo-64"),
+            extendSite(InternetArchive, "details/No-Intro_N64_Collection", "Archive (Superbio N64 Collection)"),
+            
         ],
         torrents: [
             extendSite(Minerva, "browse/No-Intro/Nintendo%20-%20Nintendo%2064%20(BigEndian)/")
