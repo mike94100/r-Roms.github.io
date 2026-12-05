@@ -11,8 +11,11 @@ const sites: Link[] = [
     {
         name: "Minerva Archive",
         url: "https://minerva-archive.org",
-        description: "Torrents are provided as large collections. " +
-        "Your client should be able to select specific files to " +
+        description: "Torrents are provided as large collections " +
+        "not for specific ROMs. You will need to ensure all files " +
+        "are deselected after adding the torrent and selecting " +
+        "only the files you want to download. " +
+        "Your client must be able to select specific files to " +
         "download.<br>" +
         "<a href='https://discord.com/invite/MiNERVA-archive' " +
         "class='link'>Discord</a><br>" +
